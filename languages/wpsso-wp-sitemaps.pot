@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the WPSSO WP Sitemaps XML package.
 msgid ""
 msgstr ""
-"Project-Id-Version: WPSSO WP Sitemaps XML 8.4.0\n"
+"Project-Id-Version: WPSSO WP Sitemaps XML 8.5.0-dev.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wpsso-wp-"
 "sitemaps\n"
 "POT-Creation-Date: 2026-MO-DA HO:MI+ZONE\n"
@@ -277,57 +277,57 @@ msgctxt "metabox title"
 msgid "WordPress Sitemaps"
 msgstr ""
 
-#: lib/submenu/wp-sitemaps.php:58
+#: lib/submenu/wp-sitemaps.php:52
 msgctxt "option comment"
 msgid "(requires %s for video details)"
 msgstr ""
 
-#: lib/submenu/wp-sitemaps.php:61
+#: lib/submenu/wp-sitemaps.php:55
 msgctxt "option comment"
 msgid "(post sitemaps limited to %d when news sitemaps enabled)"
 msgstr ""
 
-#: lib/submenu/wp-sitemaps.php:65
+#: lib/submenu/wp-sitemaps.php:59
 msgctxt "option label"
 msgid "WordPress Sitemaps URL"
 msgstr ""
 
-#: lib/submenu/wp-sitemaps.php:70
+#: lib/submenu/wp-sitemaps.php:64
 msgctxt "option label"
 msgid "Include in WP Sitemaps"
 msgstr ""
 
-#: lib/submenu/wp-sitemaps.php:75
+#: lib/submenu/wp-sitemaps.php:69
 msgctxt "option label"
 msgid "Post Type for News Sitemaps"
 msgstr ""
 
-#: lib/submenu/wp-sitemaps.php:80
+#: lib/submenu/wp-sitemaps.php:74
 msgctxt "option label"
 msgid "News Publication Cut-Off"
 msgstr ""
 
-#: lib/submenu/wp-sitemaps.php:85
+#: lib/submenu/wp-sitemaps.php:79
 msgctxt "option label"
 msgid "News Publication Name"
 msgstr ""
 
-#: lib/submenu/wp-sitemaps.php:91
+#: lib/submenu/wp-sitemaps.php:85
 msgctxt "option label"
 msgid "Include Images Sitemaps"
 msgstr ""
 
-#: lib/submenu/wp-sitemaps.php:94
+#: lib/submenu/wp-sitemaps.php:88
 msgctxt "option comment"
 msgid "(not required)"
 msgstr ""
 
-#: lib/submenu/wp-sitemaps.php:97
+#: lib/submenu/wp-sitemaps.php:91
 msgctxt "option label"
 msgid "Include Videos Sitemaps"
 msgstr ""
 
-#: lib/submenu/wp-sitemaps.php:103
+#: lib/submenu/wp-sitemaps.php:97
 msgctxt "option label"
 msgid "Maximum URLs per Sitemap"
 msgstr ""

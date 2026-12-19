@@ -33,12 +33,6 @@ if ( ! class_exists( 'WpssoWpsmSubmenuWpSitemaps' ) && class_exists( 'WpssoAdmin
 			);
 		}
 
-		/*
-		 * Remove the "Change to View" button from this settings page.
-		 */
-		protected function add_form_buttons_change_show_options( &$form_button_rows ) {
-		}
-
 		protected function get_table_rows( $page_id, $metabox_id, $tab_key = '', $args = array() ) {
 
 			$table_rows = array();
