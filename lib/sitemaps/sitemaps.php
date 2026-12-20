@@ -39,7 +39,7 @@ if ( ! class_exists( 'WpssoWpsmSitemaps' ) && class_exists( 'WP_Sitemaps' ) ) {
 		 */
 		public static function get_news_pub_name( $mixed = 'current' ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			$news_pub_name = SucomUtilOptions::get_key_value( 'wpsm_news_pub_name', $wpsso->options, $mixed );
 			$news_pub_name = trim( preg_replace( '/ *\(.*\) */', ' ', $news_pub_name ) );
@@ -54,7 +54,7 @@ if ( ! class_exists( 'WpssoWpsmSitemaps' ) && class_exists( 'WP_Sitemaps' ) ) {
 
 		public static function get_default_news_pub_name( $mixed = 'current' ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			$news_pub_name = SucomUtilWP::get_site_name( $wpsso->options, $mixed );
 			$news_pub_name = trim( preg_replace( '/ *\(.*\) */', ' ', $news_pub_name ) );
